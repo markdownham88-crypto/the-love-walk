@@ -7,3 +7,7 @@ Rod Anderson's *The Love Walk*, given whole, as the governing key to Christian l
 Rooms include: He Carried It All · What He Carried · The Threefold Passage · The Healing Rooms · Graham Cooke, Prophetic Wisdom (cross-examined) · The Rose of Fire · The Love Decoder · The Atlas of Christian Love Mysticism · The Mirror of 1 Corinthians 13 · The Mending · Discerning Love.
 
 Live: https://markdownham88-crypto.github.io/the-love-walk/
+
+## Sister edition
+
+[The Charcoal Fire · Becoming Love](https://markdownham88-crypto.github.io/the-love-walk/charcoal-fire/) — Brodie's John through Lonergan and Balthasar.
